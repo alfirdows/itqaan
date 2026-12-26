@@ -27,7 +27,7 @@ See the Credits page inside the site.
 - Quran text (Uthmani, Ḥafṣ): Quran data provided by [Quran Foundation](https://quran.foundation) ([Quran.com](https://quran.com))
 - Recitation: Sheikh Ibrahim Al-Akhdar, streamed from [EveryAyah.com](https://everyayah.com) (links only, no audio files are copied)
 - Verse meanings: opened on [Quran.com](https://quran.com). No translation text is stored in this site.
-- Fonts: Amiri Quran, Aref Ruqaa, IBM Plex Sans Arabic, Inter (Google Fonts, SIL Open Font License)
+- Fonts: Amiri Quran, Aref Ruqaa, IBM Plex Sans Arabic, Inter, Newsreader (Google Fonts, SIL Open Font License)
 - QR Code is a registered trademark of DENSO WAVE INCORPORATED
 - Lessons, questions, pictures and design: written and drawn for this project
 
